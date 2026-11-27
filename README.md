@@ -253,6 +253,7 @@
 - [**@stryker-mutator/vitest-runner**](https://stryker-mutator.io/docs/stryker-js/vitest-runner/) — Measure test effectiveness with Stryker mutation testing.
 - [**oxmutate**](https://github.com/ofri-peretz/burgee/tree/main/packages/oxmutate) — Find test gaps with mutation testing and formal model oracles.
 - [**saidvsdid**](https://github.com/JorgeAV99/saidvsdid) — Detect deleted, skipped, or weakened tests and test configuration changes in pull requests.
+- [**targeted-mutation**](https://github.com/t-k/targeted-mutation-ts) — Find missing test inputs and assertions with mutations based on observed values.
 - [**test-inventory**](https://github.com/Huldoser/test-inventory) — Extract test metadata from source, including tags, skip conditions, and skip reasons.
 - [**vitest-dedup**](https://github.com/figueiredoluiz/vitest-dedup) — Find duplicate and near-duplicate tests through static analysis.
 - [**vitest-flaky**](https://github.com/sansanth/vitest-flaky) — Find flaky tests locally by varying timer delays and test order, with seeds for replay.
