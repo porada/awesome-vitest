@@ -239,6 +239,7 @@
 - [**@vitejs/devtools-vitest**](https://devtools.vite.dev/vitest/) — Run and watch tests from Vite DevTools.
 - [**neotest-vitest**](https://github.com/marilari88/neotest-vitest) — Run and debug tests in Neovim through Neotest.
 - [**testlanes**](https://github.com/dblock/testlanes) — Balance test shards in GitHub Actions using automatically collected timing history.
+- [**vitest-pool-fastforks**](https://github.com/magurotuna/vitest-pool-fastforks) — Reduce test startup overhead with reused child processes and a fresh Node.js environment for each file.
 
 ### Test Selection
 
