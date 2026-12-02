@@ -12,7 +12,7 @@
 	"engines": {
 		"node": ">=26"
 	},
-	"packageManager": "pnpm@12.18.0",
+	"packageManager": "pnpm@12.25.1",
 	"devDependencies": {
 		"@standard-config/prettier": "^1.23.1",
 		"prettier": "^3.10.1",
