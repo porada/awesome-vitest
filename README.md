@@ -147,6 +147,7 @@
 - [**@cloudflare/vitest-plugin**](https://developers.cloudflare.com/workers/testing/vitest-integration/) — Run tests in a Cloudflare Workers runtime.
 - [**@webcontainer/test**](https://github.com/stackblitz/webcontainer-test) — Test applications running in StackBlitz WebContainers.
 - [**biloba**](https://github.com/onsi/biloba/tree/master/typescript) — Test web apps in Chrome from Node.js, with isolated sessions.
+- [**slicetest**](https://github.com/revo1290/slicetest) — Run API integration tests with real databases, stubbed services, and OpenAPI checks.
 - [**vitecompose**](https://github.com/vitekube/vitecompose) — Run integration tests against Docker Compose stacks, with stack reuse and failure diagnostics.
 - [**vitekube**](https://github.com/vitekube/vitekube) — Run Kubernetes integration tests on real clusters with isolated namespaces.
 - [**vitest-environment-happy-dom-extended**](https://github.com/laststance/happy-dom-extended/tree/main/packages/vitest-happy-dom-extended) — Run tests in Happy DOM with real Canvas 2D rendering and extended Web APIs.
