@@ -235,6 +235,7 @@
 
 - [**@djankies/vitest-mcp**](https://github.com/djankies/vitest-mcp) — Run tests through MCP with structured results and coverage analysis.
 - [**@knapsack-pro/vitest**](https://github.com/KnapsackPro/knapsack-pro-js/tree/main/packages/vitest) — Dynamically distribute tests across CI nodes using Knapsack Pro.
+- [**@liveapp/dvitest**](https://github.com/liveappbase/dvitest) — Queue test runs across projects and optionally run them on remote machines.
 - [**@nx/vitest**](https://nx.dev/docs/technologies/test-tools/vitest/introduction) — Run tests in Nx workspaces, with inferred tasks and CI splitting by test file.
 - [**@vitejs/devtools-vitest**](https://devtools.vite.dev/vitest/) — Run and watch tests from Vite DevTools.
 - [**neotest-vitest**](https://github.com/marilari88/neotest-vitest) — Run and debug tests in Neovim through Neotest.
