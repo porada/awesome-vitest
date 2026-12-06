@@ -206,7 +206,7 @@
 ### Test Utilities
 
 - [**@logtape/testing-vitest**](https://github.com/dahlia/logtape/tree/main/packages/testing-vitest) — Report LogTape logs when tests fail.
-- [**openapi-matchers**](https://github.com/josunghoon53/openapi-matchers) — Check HTTP responses against an OpenAPI spec and list documented responses that no test checked.
+- [**openapi-matchers**](https://github.com/josunghoon53/openapi-matchers) — Validate HTTP responses against OpenAPI specifications and report untested responses.
 - [**standard-matchers**](https://github.com/catena-labs/standard-parse/tree/main/packages/standard-matchers) — Validate against Standard Schema, with assertions on parsed values.
 - [**vitest-browser-commands**](https://github.com/ocavue/vitest-browser-commands/tree/master/packages/vitest-browser-commands) — Control input, emulate media, and request garbage collection with Playwright.
 - [**vitest-fail-on-console**](https://github.com/thomasbrodusch/vitest-fail-on-console) — Fail tests on unexpected console errors and warnings.
