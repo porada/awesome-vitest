@@ -1,6 +1,6 @@
 # Project Documentation
 
-This document records constraints, durable facts, maintenance decisions, and rationale that are not obvious from source and configuration. `AGENTS.md` remains authoritative for agent instructions.
+See [`AGENTS.md`](../AGENTS.md) for project instructions.
 
 ## Tooling
 

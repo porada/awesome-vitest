@@ -1,21 +1,15 @@
 # Agent Instructions
 
-## Overview
-
-- **Disclosure:** The repository is public and open source.
-
-## Agent Documentation
-
 | Source | Authority and Ownership |
 | --- | --- |
 | `AGENTS.md` | Defines project instructions, scope, and documentation authority. Applicable project instructions override global defaults. |
-| Project-authored skill directories under `.agents/skills/` | Own delegated domain policy, workflows, validation, and reporting exceptions without contradicting applicable `AGENTS.md` instructions. |
-| `.agents/PROJECT.md` | Records constraints, durable facts, maintenance decisions, and rationale. It doesn’t override agent instructions. |
+| Project-authored skill directories under [`.agents/skills/`](.agents/skills/) | Own delegated domain policy, workflows, validation, and reporting exceptions without contradicting applicable `AGENTS.md` instructions. Use [`add-entry`](.agents/skills/add-entry/SKILL.md) to assess proposed resources. |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Defines submission requirements for contributors. |
+| [`.agents/PROJECT.md`](.agents/PROJECT.md) | Consult the relevant sections for project constraints, durable facts, maintenance decisions, and rationale. This file doesn’t override agent instructions. |
 
 ## General
 
-- **Navigation:** Consult the relevant sections of `.agents/PROJECT.md`.
-- **Durable knowledge:** Add project knowledge to `.agents/PROJECT.md` only when its absence would likely cause a wrong future decision or substantial repeated investigation. Capture non-obvious constraints and rationale not already clear from canonical configuration, instructions, or source. Don’t record optimization recaps, routine implementation details, or workflow summaries. Prefer updating existing material over adding another explanation. If the task doesn’t permit the edit, report deferred documentation work only if it meets this threshold.
+- **Disclosure:** The repository is public and open source.
 
 ## List Entry Format
 
