@@ -194,6 +194,7 @@
 ### Database Testing
 
 - [**neon-testing**](https://github.com/starmode-base/neon-testing) — Run tests against isolated Neon Postgres branches.
+- [**vitest-dynoxide**](https://github.com/seek-oss/vitest-dynoxide) — Test DynamoDB integrations with automatic table setup and isolation between test files.
 - [**vitest-groq**](https://github.com/sanity-labs/vitest-groq) — Test GROQ queries and execution plans.
 - [**vitest-mongo**](https://github.com/danielpza/vitest-mongo) — Start MongoDB test instances and expose their connection URI.
 - [**vitest-prisma**](https://github.com/aiji42/vitest-prisma) — Roll back Prisma database changes after each test, with savepoints for nested transactions.
