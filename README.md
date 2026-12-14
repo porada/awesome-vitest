@@ -258,6 +258,7 @@
 
 - [**@mizchi/mutator**](https://github.com/mizchi/mutator) — Find gaps in tests through mutation testing, with Git diff filtering and cached results.
 - [**@stryker-mutator/vitest-runner**](https://stryker-mutator.io/docs/stryker-js/vitest-runner/) — Measure test effectiveness with Stryker mutation testing.
+- [**mootant**](https://github.com/mootantjs/mootant) — Find test gaps with mutation testing, including in Vue and Svelte components, and close them with an agent skill.
 - [**oxmutate**](https://github.com/ofri-peretz/burgee/tree/main/packages/oxmutate) — Find test gaps with mutation testing and formal model oracles.
 - [**saidvsdid**](https://github.com/JorgeAV99/saidvsdid) — Detect deleted, skipped, or weakened tests and test configuration changes in pull requests.
 - [**targeted-mutation**](https://github.com/t-k/targeted-mutation-ts) — Find missing test inputs and assertions with mutations based on observed values.
