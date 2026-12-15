@@ -249,6 +249,7 @@
 ### Test Selection
 
 - [**@goodfoot/vitest-cache**](https://github.com/goodfoot-io/marketplace/tree/main/packages/vitest-cache) — Cache passing test results by input content, with reuse across Git worktrees.
+- [**barringer**](https://github.com/remylagerweij/barringer/tree/main/packages/barringer) — Select tests affected by changes to individual exports, accounting for module mocks.
 - [**bivium**](https://github.com/metonym/bivium) — Select affected tests before installing project dependencies.
 - [**tracegate-ci**](https://github.com/davidscotttufts/tracegate-ci) — Validate test selection against full runs before skipping tests in local CI, then spot-check the skips.
 - [**vitest-affected**](https://github.com/craigvandotcom/vitest-affected) — Select affected tests using a persistent runtime dependency graph.
