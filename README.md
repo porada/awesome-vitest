@@ -91,7 +91,6 @@
 - [**@qualflare/vitest**](https://github.com/Qualflare/qualflare-vitest) — Qualflare reporter with retry history.
 - [**@testream/vitest-reporter**](https://docs.testream.app/reporters/vitest) — Testream reporter with Jira integration.
 - [**allure-vitest**](https://github.com/allure-framework/allure-js/tree/main/packages/allure-vitest) — Allure reporter with test steps and attachments.
-- [**flaky-quarantine**](https://github.com/nathaniel-bishop/flaky-quarantine) — Reporter that records retries, to find flaky tests in CI and quarantine them, with the state kept on a git branch.
 - [**power-mode-reporter.vitest**](https://github.com/nomasprime/power-mode-reporter.vitest) — Customizable dot reporter with macOS sound notifications.
 - [**vitest-llm-reporter**](https://github.com/hansjm10/vitest-llm-reporter) — JSON reporter for LLMs, with compact output, failure context, and streaming progress.
 - [**vitest-md-reporter**](https://github.com/robertozmc/vitest-md-reporter) — Markdown reporter for CI and coding agents.
@@ -259,6 +258,7 @@
 
 - [**@mizchi/mutator**](https://github.com/mizchi/mutator) — Find gaps in tests through mutation testing, with Git diff filtering and cached results.
 - [**@stryker-mutator/vitest-runner**](https://stryker-mutator.io/docs/stryker-js/vitest-runner/) — Measure test effectiveness with Stryker mutation testing.
+- [**flaky-quarantine**](https://github.com/nathaniel-bishop/flaky-quarantine) — Detect and quarantine flaky tests in CI, with history stored on a Git branch.
 - [**mootant**](https://github.com/mootantjs/mootant) — Find test gaps with mutation testing, including Vue and Svelte templates.
 - [**oxmutate**](https://github.com/ofri-peretz/burgee/tree/main/packages/oxmutate) — Find test gaps with mutation testing and formal model oracles.
 - [**saidvsdid**](https://github.com/JorgeAV99/saidvsdid) — Detect deleted, skipped, or weakened tests and test configuration changes in pull requests.
