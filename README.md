@@ -271,7 +271,7 @@
 
 ### Agent Skills
 
-- [**antfu/skills**](https://github.com/antfu/skills) — Collection of agent skills by Anthony Fu, including Vitest.
+- [**antfu/skills@vitest**](https://github.com/antfu/skills/blob/main/skills/vitest/SKILL.md) — Guidance on writing tests, mocking, configuring coverage, and using fixtures.
 
 <div>&nbsp;</div>
 
