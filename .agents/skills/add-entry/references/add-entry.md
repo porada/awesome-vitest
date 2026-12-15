@@ -90,7 +90,7 @@ Don’t let recipient uncertainty prevent an otherwise approved addition from be
 
 During workflow selection, don’t mention this check or its result, failure, or selected workflow unless the user asks. This affects narration only, not required tool approvals.
 
-Run this read-only check once per invocation when a placement issue, proposed addition or publication, or thread completion evaluation first requires workflow selection, using `gh`’s existing authentication for `github.com`:
+Run this read-only check once per invocation, the first time you need to select a workflow. Use `gh`’s existing authentication for `github.com`:
 
 ```sh
 gh api graphql --hostname github.com \

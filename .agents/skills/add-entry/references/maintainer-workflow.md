@@ -1,5 +1,27 @@
 # Maintainer Workflow
 
+## Split Entries Into Threads
+
+Start a fresh thread for each resource in input order. Use the invoking thread’s model and reasoning effort. Keep all threads in the same checkout on `main`. Don’t fork the conversation or copy its history.
+
+Direct each thread to follow [`.agents/skills/add-entry/SKILL.md`](../SKILL.md) for its resource alone. Include the supplied name or link and all applicable user instructions, including those for the whole batch. Pass along only established context that affects that entry, such as a prior wording decision or evidence of a rename. Omit background when none applies.
+
+Each thread delivers its own results and handles its own approvals and follow-ups. If an instruction links entries, put the affected threads in direct contact. Have them exchange only what the dependent step needs, such as a decision or a draft before they finalize shared wording. Don’t have them read each other’s conversations.
+
+Designate the first entry thread as coordinator and give the others its ID. In each assignment, direct the thread to [coordinate changes on `main`](#coordinate-changes-on-main) before proposing a push or editing the list.
+
+Verify that each thread received its request and return the thread links in input order. If a handoff couldn’t be verified with the requested settings, keep the invoking thread open, identify the affected resource, and ask how to proceed.
+
+Verified handoffs complete the invoking thread’s work on those entries. If a global **Thread cleanup** policy exists, [settle the invoking thread](#complete-maintainer-threads) as soon as no other work remains there, even if it made no recommendation. Otherwise, leave it open. Don’t wait for the entry threads to finish. Each follows the usual [completion rules](add-entry.md#deliver-results).
+
+### Coordinate Changes on `main`
+
+The coordinator grants one turn at a time, including its own. It schedules local-only commits after planned pushes or resolves conflicting requirements with the user before committing.
+
+Other entry threads request a turn from the coordinator and wait for confirmation, reopening its thread if needed. They report whether they plan to push or keep the commit local and notify the coordinator when plans change, work pauses, or a turn ends. Limit these messages to thread IDs and scheduling details.
+
+Each entry thread uses one turn to check outgoing commits for a push proposal and releases it before asking for approval. An approved addition gets a separate turn from the final duplication check through the commit and any approved push.
+
 ## Greet Resource Contacts
 
 Use this procedure whenever preparing maintainer approval for addition or publication actions, regardless of the assessment outcome or which actions have already completed. Prepare recipients and greetings before requesting approval, reusing evidence from the assessment.
