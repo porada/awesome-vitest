@@ -91,6 +91,7 @@
 - [**@qualflare/vitest**](https://github.com/Qualflare/qualflare-vitest) — Qualflare reporter with retry history.
 - [**@testream/vitest-reporter**](https://docs.testream.app/reporters/vitest) — Testream reporter with Jira integration.
 - [**allure-vitest**](https://github.com/allure-framework/allure-js/tree/main/packages/allure-vitest) — Allure reporter with test steps and attachments.
+- [**flaky-quarantine**](https://github.com/nathaniel-bishop/flaky-quarantine) — Reporter that records retries, to find flaky tests in CI and quarantine them, with the state kept on a git branch.
 - [**power-mode-reporter.vitest**](https://github.com/nomasprime/power-mode-reporter.vitest) — Customizable dot reporter with macOS sound notifications.
 - [**vitest-llm-reporter**](https://github.com/hansjm10/vitest-llm-reporter) — JSON reporter for LLMs, with compact output, failure context, and streaming progress.
 - [**vitest-md-reporter**](https://github.com/robertozmc/vitest-md-reporter) — Markdown reporter for CI and coding agents.
