@@ -119,6 +119,7 @@
 - [**@brachkow/vitest-image-snapshot**](https://github.com/brachkow/vitest-image-snapshot) — Compare PNG snapshots with async matching for concurrent tests.
 - [**@chialab/vitest-csf-visual-regression**](https://chialab.github.io/rna/guide/vitest-csf-visual-regression) — Generate screenshot tests from Storybook stories with deterministic mocks.
 - [**@chromatic-com/vitest**](https://www.chromatic.com/docs/vitest/) — Capture DOM snapshots from Browser Mode tests for visual regression testing and review in Chromatic.
+- [**@snapvisor/vitest**](https://github.com/DevinoSolutions/snapvisor-js/tree/main/packages/vitest) — Diff browser screenshots and value snapshots against approved baselines in Snapvisor and report on pull requests.
 - [**@storycap-testrun/browser**](https://github.com/reg-viz/storycap-testrun/tree/main/packages/browser) — Capture Storybook screenshots with stability checks and per-story controls.
 - [**@uiverify/vitest**](https://github.com/uiverify/uiverify/tree/main/packages/vitest) — Capture DOM snapshots from component tests for hosted visual regression testing.
 - [**v-snap**](https://github.com/yortus/mvt-games/tree/main/packages/v-snap) — Snapshot canvas and HTML views in Chromium with controlled fonts and software rendering.
