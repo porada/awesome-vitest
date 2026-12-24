@@ -263,6 +263,7 @@
 - [**@stryker-mutator/vitest-runner**](https://stryker-mutator.io/docs/stryker-js/vitest-runner/) — Measure test effectiveness with Stryker mutation testing.
 - [**flaky-quarantine**](https://github.com/nathaniel-bishop/flaky-quarantine) — Detect and quarantine flaky tests in CI, with history stored on a Git branch.
 - [**mootant**](https://github.com/mootantjs/mootant) — Find test gaps with mutation testing, including Vue and Svelte templates.
+- [**orphan-tests**](https://github.com/Aadi071/orphan-tests) — Find test files that no GitHub Actions job runs and explain why.
 - [**oxmutate**](https://github.com/ofri-peretz/burgee/tree/main/packages/oxmutate) — Find test gaps with mutation testing and formal model oracles.
 - [**saidvsdid**](https://github.com/JorgeAV99/saidvsdid) — Detect deleted, skipped, or weakened tests and test configuration changes in pull requests.
 - [**targeted-mutation**](https://github.com/t-k/targeted-mutation-ts) — Find missing test inputs and assertions with mutations based on observed values.
