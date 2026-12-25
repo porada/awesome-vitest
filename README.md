@@ -259,6 +259,7 @@
 
 ### Test Analysis
 
+- [**@frontendcasebook/vitest-env-audit**](https://github.com/AnimeshPandey/frontendcasebook/tree/main/packages/vitest-env-audit) — Find test files that pass without jsdom or happy-dom, with the setup time each one pays, and pin them to node.
 - [**@mizchi/mutator**](https://github.com/mizchi/mutator) — Find gaps in tests through mutation testing, with Git diff filtering and cached results.
 - [**@stryker-mutator/vitest-runner**](https://stryker-mutator.io/docs/stryker-js/vitest-runner/) — Measure test effectiveness with Stryker mutation testing.
 - [**flaky-quarantine**](https://github.com/nathaniel-bishop/flaky-quarantine) — Detect and quarantine flaky tests in CI, with history stored on a Git branch.
