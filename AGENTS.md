@@ -10,6 +10,7 @@
 ## General
 
 - **Disclosure:** The repository is public and open source.
+- **Skill descriptions:** Keep maintainer workflows out of project-authored skill descriptions. Document them in skill bodies or references.
 
 ## List Entry Format
 

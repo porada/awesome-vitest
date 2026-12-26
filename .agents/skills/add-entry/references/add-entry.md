@@ -69,6 +69,8 @@ Count distinct candidates across messages in the thread, restarting after an ent
 
 Leave the title unchanged for wording-only work. Never rename another thread. If renaming isn’t supported, skip it without changing the assessment.
 
+For a pull request invocation, continue with [PR approval and execution](entry-pull-requests.md#approve-remaining-actions) instead of **Add Approved Entries** below. That route owns publication through the existing PR.
+
 Before returning final results, if a global **Thread cleanup** policy exists and the thread contains a positive recommendation, use [maintainer verification](#verify-maintainer-account) and, if it enables the maintainer workflow, evaluate [maintainer thread completion](maintainer-workflow.md#complete-maintainer-threads). This also applies to invocations that required no addition or publication actions. Without a global **Thread cleanup** policy, leave the thread open and don’t archive it.
 
 ### Add Approved Entries
