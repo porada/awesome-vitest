@@ -113,6 +113,6 @@ If a request times out or its outcome is uncertain, inspect that exact commit’
 
 ## Complete Maintainer Threads
 
-Evaluate the full thread, including recommendations made before earlier addition commits and additions the user requested despite a negative assessment. Treat as pending only inclusion decisions, approvals, or execution steps needed to finish positively recommended resources or other user-requested work. Explicitly omitted actions aren’t pending work.
+Evaluate the full thread, including recommendations made before earlier addition commits and additions the user requested despite a negative assessment. Treat as pending only unfinished decisions and actions for positively recommended resources, other user-requested work, or promised follow-ups. Keep them pending until completed, explicitly dismissed by the user, or transferred through a verified handoff with established continuation ownership. A request to stop after assessment, commit, or push pauses the remaining work without dismissing the recommendation.
 
-When every positively recommended resource has reached its agreed completion point and no requested work remains, complete the current thread without another confirmation using the completion action and safeguards prescribed by the global **Thread cleanup** policy. This completion rule applies to the current thread regardless of who created it.
+When no pending work remains, complete the current thread without another confirmation using the completion action and safeguards prescribed by the global **Thread cleanup** policy. This completion rule applies to the current thread regardless of who created it.

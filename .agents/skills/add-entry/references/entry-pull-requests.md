@@ -2,7 +2,7 @@
 
 ## Resolve Submission
 
-Accept a pull request URL or a PR number in `porada/awesome-vitest`. Read its current metadata, complete diff, and submission notes. Record the PR URL and number, author, base repository and branch, head repository and branch, and head SHA. Use [maintainer verification](add-entry.md#verify-maintainer-account) to select whether maintainer actions are available.
+Accept a pull request URL or a PR number in `porada/awesome-vitest`. Read its current metadata, complete diff, and submission notes. Use `gh api` with its existing authentication when host tools omit required metadata. Record the PR URL and number, author, base repository and branch, head repository and branch, and head SHA. Use [maintainer verification](add-entry.md#verify-maintainer-account) to select whether maintainer actions are available.
 
 When maintainer verification succeeds for an open fork PR, require maintainer edit permission under the [submission requirements](../../../../CONTRIBUTING.md), even when the entry and placement already match. If it’s disabled, flag it immediately, before assessing the resource. Explain that the submitter needs to enable it before you can offer publication.
 
@@ -23,6 +23,8 @@ Return to **Approve Remaining Actions** below after delivering the assessment. U
 ## Approve Remaining Actions
 
 Continue only when inclusion is recommended or the user explicitly chooses inclusion, the proposed entry is ready, and the PR is eligible for the maintainer path above. Without an explicit inclusion decision, report a negative or deferred recommendation without editing, merging, or closing the PR. Honor explicit assessment-only, wording-only, preview, and narrower execution requests.
+
+Before offering a merge, select an interface that supports the [required squash request](#squash-and-verify). Establish its field support and authenticated account through tool contracts and read-only requests. Use `gh api` with its existing authentication when host tools cannot meet those requirements, and report any remaining limitation before requesting merge approval.
 
 Before requesting approval, check mergeability and whether the proposed placement can be applied to the PR head. If conflicts or changes on the target branch require a base update, explain and resolve that integration separately before offering this edit and merge. Being behind the target branch alone doesn’t require an update.
 
@@ -49,6 +51,8 @@ Otherwise, fetch the verified head branch and confirm the fetched commit matches
 Replace the submitted entry with the approved complete entry and move it to the approved category and position under the project’s ordering rules. Preserve the contributor’s existing commits. Inspect the complete resulting PR diff against the current target branch, confirming that it contains only the approved resource addition. Recheck duplication against that branch before publication.
 
 Run the required repository checks and use the applicable commit workflow to create one maintainer edit commit with the message above. If the entry and placement already match, skip the edit commit. Push the edit explicitly to the recorded head repository and original head branch. A local worktree branch name doesn’t change that destination. Use a normal push, preserving intervening contributor work if the remote branch advanced.
+
+After pushing, confirm that the PR head matches the pushed commit and verify that its CI checks pass, including when merging is deferred. Use the host’s PR monitoring workflow while checks are pending. Resolve failures within existing authority or report the remaining issue. Complete a push-only request only after the checks for that exact head pass.
 
 ## Squash and Verify
 
