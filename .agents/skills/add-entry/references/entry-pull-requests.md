@@ -18,6 +18,8 @@ Follow the regular [Add Entry](add-entry.md) workflow from **Resolve Scope** thr
 
 Independently recommend the complete entry and its placement. The submitted name, link, description, category, and position are evidence, not constraints on the recommendation. Preserve explicit user wording decisions under the regular workflow. Apply the same assessment criteria and output contract as for a resource supplied directly.
 
+Derive the name and URL independently from verified sources. Don’t copy them from the submission.
+
 Return to **Approve Remaining Actions** below after delivering the assessment. Use this PR path instead of the direct addition, greeting, and publication procedures in **Add Approved Entries**. Keep any necessary category restructuring in the regular workflow’s separately approved category work.
 
 ## Approve Remaining Actions
@@ -27,6 +29,8 @@ Continue only when inclusion is recommended or the user explicitly chooses inclu
 Before offering a merge, select an interface that supports the [required squash request](#squash-and-verify). Establish its field support and authenticated account through tool contracts and read-only requests. Use `gh api` with its existing authentication when host tools cannot meet those requirements, and report any remaining limitation before requesting merge approval.
 
 Before requesting approval, check mergeability and whether the proposed placement can be applied to the PR head. If conflicts or changes on the target branch require a base update, explain and resolve that integration separately before offering this edit and merge. Being behind the target branch alone doesn’t require an update.
+
+Before requesting approval, retrieve the raw Markdown line at the assessed PR head through Git or an API. Use a local command to compare it byte for byte with the independently prepared entry, passing both lines as data. Visual inspection is insufficient. Check placement and the formatting of the addition separately. Any difference requires an edit commit. Repeat these checks if the head, proposed entry, or placement changes.
 
 Show the complete current entry in the regular entry presentation format, its category and position under the project’s ordering rules, and the change from the submission. Show the PR URL, exact head repository and branch that would receive the edit, target branch, and the complete messages below. Explain whether an edit commit is needed. Preview the entry and each message only once in the response.
 
@@ -38,19 +42,21 @@ Update entry
 
 For the squash commit, use the regular [addition message](add-entry.md#create-addition-commits) with the verified resource name, followed by the PR number as ` (#<pr-number>)`. Always include that suffix. The squash commit body is empty, with no coauthorship notes or other trailers. Preserve the submitter as the squash commit’s author.
 
-Ask one confirmation covering the remaining actions: setting up the PR worktree when needed, applying the displayed entry, creating and pushing its edit commit when needed, and squash-merging the PR. Approval covers those displayed actions for this PR. Reuse existing approval for the unchanged entry and destinations, and omit completed actions. Changes to the approved entry or publication destinations require a revised preview and approval.
+Ask one confirmation covering the remaining actions: setting up the PR worktree when needed, applying the displayed entry, creating and pushing its edit commit when needed, and squash-merging the PR. Approval covers those displayed actions for this PR. Reuse approval only for actions already covered with the same entry and destinations. Omit completed actions. Preview and obtain approval for changes to the entry or destinations and any newly required actions, including a maintainer edit and push.
 
 ## Apply Approved Entry
 
 After approval, re-read the PR and confirm its head, destinations, and complete diff still match the assessed submission. If they changed, inspect the new state and resolve its effect on the assessment and approval before continuing.
 
-If the submitted entry and placement already match, skip the edit commit and push. Also skip checkout setup when existing validation for the current PR head establishes all required repository checks, then continue at **Squash and Verify**.
+When the line, placement, and formatting match, skip the edit commit and the push. In that case, skip checkout setup and continue at **Squash and Verify** if existing validation covers all required checks for the current PR head.
 
-Otherwise, fetch the verified head branch and confirm the fetched commit matches the current PR head SHA. In T3 Code, when the thread is at the project root, use its worktree interface to move to an available local branch at that exact commit with `startFromOrigin: false`. When already bound to a worktree, reuse it only when clean and any previous work is retained on its existing branch, then create and switch to an available local branch at the verified PR head. This also applies when proceeding to another PR. If the host can’t continue from the verified head while preserving other work, pause for a checkout decision. Preserve the primary checkout and unrelated work. Outside T3 Code, use the host’s supported checkout workflow within the approved setup scope.
+If an edit commit is required or the current head still needs validation, fetch the verified head branch and confirm the fetched commit matches the current PR head SHA. In T3 Code, when the thread is at the project root, use its worktree interface to move to an available local branch at that exact commit with `startFromOrigin: false`. When already bound to a worktree, reuse it only when clean and any previous work is retained on its existing branch, then create and switch to an available local branch at the verified PR head. This also applies when proceeding to another PR. If the host can’t continue from the verified head while preserving other work, pause for a checkout decision. Preserve the primary checkout and unrelated work. Outside T3 Code, use the host’s supported checkout workflow within the approved setup scope.
 
-Replace the submitted entry with the approved complete entry and move it to the approved category and position under the project’s ordering rules. Preserve the contributor’s existing commits. Inspect the complete resulting PR diff against the current target branch, confirming that it contains only the approved resource addition. Recheck duplication against that branch before publication.
+If only validation remains before merging, run the required checks on the unchanged head and continue at **Squash and Verify** once they pass. Follow the remaining edit steps only when an edit commit is required.
 
-Run the required repository checks and use the applicable commit workflow to create one maintainer edit commit with the message above. If the entry and placement already match, skip the edit commit. Push the edit explicitly to the recorded head repository and original head branch. A local worktree branch name doesn’t change that destination. Use a normal push, preserving intervening contributor work if the remote branch advanced.
+Replace the submitted entry with the approved complete entry and move it to the approved category and position under the project’s ordering rules. Correct any formatting discrepancies introduced by the addition, including extra blank lines. Preserve the contributor’s existing commits. Inspect the complete resulting PR diff against the current target branch, confirming that it contains only the approved resource addition. Recheck duplication against that branch before publication.
+
+Run the required repository checks and use the applicable commit workflow to create one maintainer edit commit with the message above. Push the edit explicitly to the recorded head repository and original head branch. A local worktree branch name doesn’t change that destination. Use a normal push, preserving intervening contributor work if the remote branch advanced.
 
 After pushing, confirm that the PR head matches the pushed commit and verify that its CI checks pass, including when merging is deferred. Use the host’s PR monitoring workflow while checks are pending. Resolve failures within existing authority or report the remaining issue. Complete a push-only request only after the checks for that exact head pass.
 
