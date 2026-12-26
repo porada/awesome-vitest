@@ -86,7 +86,7 @@
 - [**@ctrl/sentry-tests**](https://github.com/scttcper/dom/tree/main/packages/sentry-tests) — Sentry reporter for failed and flaky tests, with execution traces and page captures.
 - [**@flakiness/vitest**](https://github.com/flakiness/vitest) — Flakiness.io reporter.
 - [**@kinora/vitest-reporter**](https://github.com/kinora-dev/kinora/tree/main/packages/vitest-reporter) — Kinora reporter with Playwright traces and Storybook integration.
-- [**@mergifyio/vitest**](https://github.com/Mergifyio/mergify-ci-integrations/tree/main/clients/ts/packages/vitest) — Mergify CI Insights reporter with flaky test detection and quarantine.
+- [**@mergifyio/vitest**](https://docs.mergify.com/test-engine/test-frameworks/vitest/) — Mergify reporter with flaky test detection and quarantine.
 - [**@probara/vitest-reporter**](https://github.com/cynch-me/probara-sdk/tree/main/packages/vitest-reporter) — Probara reporter.
 - [**@qualflare/vitest**](https://github.com/Qualflare/qualflare-vitest) — Qualflare reporter with retry history.
 - [**@testream/vitest-reporter**](https://docs.testream.app/reporters/vitest) — Testream reporter with Jira integration.
@@ -122,7 +122,7 @@
 - [**@snapvisor/vitest**](https://github.com/DevinoSolutions/snapvisor-js/tree/main/packages/vitest) — Review changes to browser screenshots and value snapshots in Snapvisor.
 - [**@storycap-testrun/browser**](https://github.com/reg-viz/storycap-testrun/tree/main/packages/browser) — Capture Storybook screenshots with stability checks and per-story controls.
 - [**@uiverify/vitest**](https://github.com/uiverify/uiverify/tree/main/packages/vitest) — Capture DOM snapshots from component tests for hosted visual regression testing.
-- [**v-snap**](https://github.com/yortus/mvt-games/tree/main/packages/v-snap) — Snapshot canvas and HTML views in Chromium with controlled fonts and software rendering.
+- [**v-snap**](https://github.com/yortus/mvt-games/tree/main/packages/libraries/v-snap) — Snapshot canvas and HTML views in Chromium with controlled fonts and software rendering.
 - [**vitest-image-snapshot**](https://github.com/webgpu-tools/wesl-js/tree/main/packages/vitest-image-snapshot) — Compare `ImageData` and PNG buffers against baselines, with HTML diff reports.
 - [**vitest-pdf-snapshot**](https://github.com/dapotatoman/vitest-pdf-snapshot) — Compare rendered PDFs against PNG snapshots.
 - [**vitest-screenshot**](https://github.com/bhouston/vitest-gpu/tree/main/packages/vitest-screenshot) — Compare canvases and pixel buffers against image baselines in Node.js.
@@ -234,7 +234,6 @@
 - [**@harnessed-ts/dom**](https://github.com/joegaudet/harnessed/tree/main/packages/dom) — Test components through reusable harnesses with Testing Library.
 - [**eutaxy**](https://github.com/Kaisenwerk/eutaxy) — Test Cloudflare Workers and AWS Lambda with deterministic simulation, fault injection, and invariant checks.
 - [**feat2test**](https://github.com/aquine-kujaruk/feat2test) — Generate TypeScript tests from Gherkin and keep editable step adapters in sync.
-- [**storyspec**](https://github.com/pluckey/storyspec/tree/main/packages/storyspec) — Link Markdown specifications to typed scenario tests and enforce traceability and architecture rules.
 - [**vitest-evals**](https://github.com/getsentry/vitest-evals/tree/main/packages/vitest-evals) — Evaluate AI applications with LLM judges, tool call assertions, and score reports.
 - [**vitiate**](https://github.com/mjkoo/vitiate) — Find bugs with fuzz testing and replay failing inputs as regression tests.
 
