@@ -73,13 +73,22 @@ Leave the title unchanged for wording-only work. Never rename another thread. If
 
 For a pull request invocation, continue with [PR approval and execution](entry-pull-requests.md#approve-remaining-actions) instead of **Add Approved Entries** below. That route owns publication through the existing PR.
 
-Before returning final results, if a global **Thread cleanup** policy exists and the thread contains a positive recommendation, use [maintainer verification](#verify-maintainer-account) and, if it enables the maintainer workflow, evaluate [maintainer thread completion](maintainer-workflow.md#complete-maintainer-threads). This also applies to invocations that required no addition or publication actions. Without a global **Thread cleanup** policy, leave the thread open and don’t archive it.
+Without a global **Thread cleanup** policy, leave the thread open and don’t archive it.
+
+Otherwise, check for either condition before returning final results.
+
+- Outside the pull request workflow, the full assessment confirms that the resource is already listed and there’s nothing else to report.
+- The thread contains a positive recommendation, even if no addition or publication actions were required.
+
+In either case, use [maintainer verification](#verify-maintainer-account). If it enables the maintainer workflow, apply the [thread completion rules](maintainer-workflow.md#complete-maintainer-threads) immediately.
 
 ### Add Approved Entries
 
-When an assessment recommends inclusion or the user explicitly chooses inclusion, use [maintainer verification](#verify-maintainer-account) to select the workflow before offering actions. Don’t offer additions for wording-only requests.
+For each resource, continue only if the assessment recommends inclusion or the user explicitly chooses inclusion. Don’t offer additions for wording-only requests.
 
-If the maintainer workflow is enabled and the request isn’t explicitly limited to assessment, follow the [maintainer approval and execution procedure](maintainer-workflow.md#greet-resource-contacts) for each resource that meets either condition above. It owns the combined confirmation before any addition or publication actions. In the standard workflow, offer to add an entry and create its separate commit only after displaying a positive recommendation, rationale, proposed placement, and complete entry. Don’t request authorization again for covered actions. Standard approval covers only the local addition and commit, not pushing or submitting a pull request.
+Use [maintainer verification](#verify-maintainer-account) to select the workflow before offering actions. If the maintainer workflow is enabled and the request isn’t explicitly limited to assessment, follow the [maintainer approval and execution procedure](maintainer-workflow.md#greet-resource-contacts). It owns the combined confirmation before any addition or publication actions.
+
+In the standard workflow, offer to add an entry and create its separate commit only after displaying a positive recommendation, rationale, proposed placement, and complete entry. Don’t request authorization again for covered actions. Standard approval covers only the local addition and commit, not pushing or submitting a pull request.
 
 ### Create Addition Commits
 
