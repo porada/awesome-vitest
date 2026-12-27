@@ -233,6 +233,7 @@
 - [**@epure/vitest**](https://github.com/epuremethod/vitest) — Run Gherkin scenarios and structured YAML fixtures as tests.
 - [**@fast-check/vitest**](https://github.com/dubzzz/fast-check/tree/main/packages/vitest) — Find edge cases with property-based testing and simplify failing inputs.
 - [**@harnessed-ts/dom**](https://github.com/joegaudet/harnessed/tree/main/packages/dom) — Test components through reusable harnesses with Testing Library.
+- [**archunit**](https://github.com/LukasNiessen/ArchUnitTS) — Enforce architectural rules, including layer boundaries and naming conventions.
 - [**eutaxy**](https://github.com/Kaisenwerk/eutaxy) — Test Cloudflare Workers and AWS Lambda with deterministic simulation, fault injection, and invariant checks.
 - [**feat2test**](https://github.com/aquine-kujaruk/feat2test) — Generate TypeScript tests from Gherkin and keep editable step adapters in sync.
 - [**vitest-evals**](https://github.com/getsentry/vitest-evals/tree/main/packages/vitest-evals) — Evaluate AI applications with LLM judges, tool call assertions, and score reports.
