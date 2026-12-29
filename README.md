@@ -246,6 +246,7 @@
 - [**@liveapp/dvitest**](https://github.com/liveappbase/dvitest) — Queue test runs across projects and optionally run them on remote machines.
 - [**@nx/vitest**](https://nx.dev/docs/technologies/test-tools/vitest/introduction) — Run tests in Nx workspaces, with inferred tasks and CI splitting by test file.
 - [**@vitejs/devtools-vitest**](https://devtools.vite.dev/vitest/) — Run and watch tests from Vite DevTools.
+- [**milon-cli**](https://github.com/di0rio/milon) — Run Vitest tests through a Rust engine and an interactive terminal interface.
 - [**neotest-vitest**](https://github.com/marilari88/neotest-vitest) — Run and debug tests in Neovim through Neotest.
 - [**testlanes**](https://github.com/dblock/testlanes) — Balance test shards in GitHub Actions using automatically collected timing history.
 - [**vitest-pool-fastforks**](https://github.com/magurotuna/vitest-pool-fastforks) — Reduce test startup overhead with reused child processes and a fresh Node.js environment for each file.
