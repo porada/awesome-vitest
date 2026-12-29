@@ -205,6 +205,7 @@
 ### Developer Tool Testing
 
 - [**@termless/test**](https://github.com/beorn/termless) — Test terminal applications across multiple terminal emulators.
+- [**boxtester**](https://github.com/boxtester-dev/boxtester) — Test AI agent sandbox policies for file access, network requests, and credentials.
 - [**eslint-vitest-rule-tester**](https://github.com/antfu-collective/eslint-vitest-rule-tester) — Test ESLint rules and autofixes with snapshots.
 - [**mcp-vitest**](https://github.com/nixrajput/mcp-vitest) — Test MCP servers.
 
