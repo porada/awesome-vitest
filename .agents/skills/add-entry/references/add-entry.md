@@ -73,9 +73,7 @@ Leave the title unchanged for wording-only work. Never rename another thread. If
 
 For a pull request invocation, continue with [PR approval and execution](entry-pull-requests.md#approve-remaining-actions) instead of **Add Approved Entries** below. That route owns publication through the existing PR.
 
-Without a global **Thread cleanup** policy, leave the thread open and don’t archive it.
-
-Otherwise, check for either condition before returning final results.
+Before returning final results, check whether either condition holds.
 
 - Outside the pull request workflow, the full assessment confirms that the resource is already listed and there’s nothing else to report.
 - The thread contains a positive recommendation, even if no addition or publication actions were required.

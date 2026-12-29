@@ -12,7 +12,7 @@ Each thread delivers its results and handles approvals and follow-ups directly w
 
 Verify that each thread received its request and return the thread links in input order. If a handoff couldn’t be verified with the requested settings, keep the invoking thread open, identify the affected resource, and ask how to proceed.
 
-Verified handoffs complete the invoking thread’s work on those entries. If a global **Thread cleanup** policy exists, [settle the invoking thread](#complete-maintainer-threads) as soon as no other work remains there, even if it made no recommendation. Otherwise, leave it open. Don’t wait for the entry threads to finish. Each follows the usual [completion rules](add-entry.md#deliver-results).
+Once all handoffs are verified, apply the [thread completion rules](#complete-maintainer-threads) to the invoking thread, even if it made no recommendation. Don’t wait for the entry threads to finish. Each follows its own [completion rules](add-entry.md#deliver-results).
 
 ## Greet Resource Contacts
 
@@ -115,4 +115,4 @@ If a request times out or its outcome is uncertain, inspect that exact commit’
 
 Evaluate the full thread, including recommendations made before earlier addition commits and additions the user requested despite a negative assessment. Treat as pending only unfinished decisions and actions for positively recommended resources, other user-requested work, or promised follow-ups. Keep them pending until completed, explicitly dismissed by the user, or transferred through a verified handoff with established continuation ownership. A request to stop after assessment, commit, or push pauses the remaining work without dismissing the recommendation.
 
-When no pending work remains, complete the current thread without another confirmation using the completion action and safeguards prescribed by the global **Thread cleanup** policy. This completion rule applies to the current thread regardless of who created it.
+When no pending work remains, settle the current thread without further confirmation, regardless of who created it. Leave it open if the client can’t preserve its history and reopen it later, or if the user asks to keep it open.
