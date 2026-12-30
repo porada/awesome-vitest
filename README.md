@@ -275,6 +275,7 @@
 - [**targeted-mutation**](https://github.com/t-k/targeted-mutation-ts) — Find missing test inputs and assertions with mutations based on observed values.
 - [**test-inventory**](https://github.com/Huldoser/test-inventory) — Extract test metadata from source, including tags, skip conditions, and skip reasons.
 - [**typescript-crap**](https://github.com/RuiCostafrg/typescript-crap) — Rank TypeScript functions by complexity and coverage, and check pull requests against a saved baseline.
+- [**tzproof**](https://github.com/Md-Nrahman/tzproof) — Find date bugs by rerunning tests across time zones and calendar edge cases.
 - [**vitest-dedup**](https://github.com/figueiredoluiz/vitest-dedup) — Find duplicate and near-duplicate tests through static analysis.
 - [**vitest-flaky**](https://github.com/sansanth/vitest-flaky) — Find flaky tests locally by varying timer delays and test order, with seeds for replay.
 
