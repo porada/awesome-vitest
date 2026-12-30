@@ -295,8 +295,8 @@ packages:
     engines: {node: '>=22.20.0'}
     hasBin: true
 
-  tar@8.2.0:
-    resolution: {integrity: sha512-vxGfN5kBxjZVoLlDE+kbbPdhK1rwJNuY4mnltxJwXEaaxm4lxL6NfAmPdZtfPfSFnzfx61PRypIhthZrjI+U8g==}
+  tar@8.2.3:
+    resolution: {integrity: sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==}
     engines: {node: '>=22'}
 
   yaml@2.9.1:
@@ -373,9 +373,9 @@ snapshots:
   skills@1.12.2:
     dependencies:
       nostics: 1.4.0
-      tar: 8.2.0
+      tar: 8.2.3
       yaml: 2.9.1
 
-  tar@8.2.0: {}
+  tar@8.2.3: {}
 
   yaml@2.9.1: {}
