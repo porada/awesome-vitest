@@ -74,6 +74,7 @@
 - [**@suites/doubles.vitest**](https://github.com/suites-dev/unit/tree/master/packages/doubles/vitest) — Automatically mock injected dependencies with Suites.
 - [**aws-sdk-client-mock-vitest**](https://github.com/stschulte/aws-sdk-client-mock-vitest) — Assert AWS SDK command calls and inputs.
 - [**obsidian-test-mocks**](https://github.com/mnaoumov/obsidian-test-mocks) — Mock the Obsidian plugin API.
+- [**react-mock-children**](https://github.com/evanbernstein/react-mock-children) — Mock React child components, assert their props, and trigger callbacks.
 - [**tomiko**](https://github.com/Tomiko-M/tomiko) — Record and replay LLM API calls, with assertions for tool calls and estimated cost.
 - [**vitest-auto-spy**](https://github.com/ASDAlexey/vitest-auto-spy) — Create typed spies from classes.
 - [**vitest-canvas-mock**](https://github.com/wobsoriano/vitest-canvas-mock) — Mock Canvas 2D APIs and snapshot recorded drawing calls.
