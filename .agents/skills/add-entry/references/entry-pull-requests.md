@@ -29,7 +29,11 @@ Follow [Add Entry](add-entry.md) from **Resolve Scope** through **Deliver Result
 
 Establish what needs correcting or improving in the listed entry. Check the claims against current project sources and, for packages, the current published version. Apply the public source and read-only inspection rules at the start of [Assess Resource Fit](resource-assessment.md#assess-resource-fit) without repeating the inclusion assessment. If a concrete suitability concern emerges, check the relevant criterion and report it separately.
 
-Follow [Prepare Entry](add-entry.md#prepare-entry). Address the PR’s purpose and include any other verified corrections the same entry needs. Preserve unrelated details that remain accurate. Reassess the category and position from the resource’s current primary purpose even if the PR only changes wording. Include a warranted move between existing categories in the same update.
+Follow [Prepare Entry](add-entry.md#prepare-entry). Address the PR’s purpose and include any other verified corrections the same entry needs.
+
+In both the proposal and the alternative, preserve unrelated details that remain accurate. Start with the listed description when one exists and stay close to its wording and emphasis where they still fit. Rephrase as needed so each version reads naturally and the alternative offers a distinct way to express the same facts.
+
+Reassess the category and position from the resource’s current primary purpose even if the PR only changes wording. Include a warranted move between existing categories in the same update.
 
 If the proposed update changes the package name or source repository, apply [Public Source Repository](resource-assessment.md#public-source-repository) and [Safety](resource-assessment.md#safety) to the new identity.
 
@@ -39,7 +43,7 @@ Recommend declining when a required check establishes a rejection reason or the 
 
 ## Compare Entries
 
-Compare only when there’s a proposed entry. Unless the user has chosen the wording, keep the submitted wording for an update if it serves readers as well as the independent draft, meets the entry requirements, and addresses a needed change to the text.
+Compare only when there’s a proposed entry. Unless the user has chosen the wording, keep the submitted wording for an update if it addresses a needed change to the text, meets the entry and [update requirements](#assess-update), and serves readers as well as the independent draft.
 
 Retrieve the raw Markdown line at the assessed PR head through Git or an API. Use a local command to compare it byte for byte with the final proposal, passing both lines as data. Visual inspection is insufficient. Check placement and formatting separately. Any difference requires an edit commit. Repeat these checks if the head, proposed entry, or placement changes.
 
