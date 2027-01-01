@@ -51,13 +51,17 @@ If preserving a user’s wording choice conflicts with the project entry require
 
 ### Choose Placement
 
-Follow the [project category rules](../../../../AGENTS.md#category-organization) and use existing categories. If none fits, report the placement issue and defer the addition until placement is resolved.
+Follow the [project category rules](../../../../AGENTS.md#category-organization) and use existing categories. If none fits, report the placement issue and defer the addition or update until placement is resolved.
+
+Only for a PR updating an existing entry, treat moving that entry between existing categories as part of choosing its placement. The category proposal rules below still apply to changes to the categories themselves or to other entries.
 
 When a supplied resource exposes a placement issue, use [maintainer verification](#verify-maintainer-account) to determine whether category proposals are available. In the standard workflow, don’t suggest or make category changes. When the maintainer workflow is enabled, suggest a new category or a relevant rename, split, merge, or reassignment of existing entries when useful. Keep proposals tied to that resource and within the project category rules rather than auditing the inventory.
 
-For maintainer proposals, explain the placement problem and proposed change. Keep this skill’s category work limited to proposals. Applying and committing a proposal requires separately approved work through the applicable change and commit workflows. If an entry depends on it, defer the addition until the category change is committed. Keep category changes out of the addition commit.
+For maintainer proposals, explain the placement problem and proposed change. Keep this skill’s category work limited to proposals. Applying and committing a proposal requires separately approved work through the applicable change and commit workflows. If an entry depends on it, defer the addition or update until the category change is committed. Keep category changes out of the entry commit.
 
 ## Deliver Results
+
+For a pull request, [compare entries](entry-pull-requests.md#compare-entries) before presenting the result. Include the comparison in the same response.
 
 For each assessed resource, identify it, state its recommendation, and provide a concise rationale with the decisive source links. Follow the selected outcome’s output contract rather than producing a fixed audit report. Call out material uncertainty or unmet submission requirements.
 
@@ -69,7 +73,7 @@ After selecting the final assessment recommendation, update the assessing thread
 
 Count distinct candidates across messages in the thread, restarting after an entry commit. A count of one defines a single-entry assessment, and reassessing the same candidate doesn’t increase it. When a new single-entry assessment follows an entry commit, replace the previous candidate’s name in the title with the current candidate’s name if needed. Preserve all other title text.
 
-Leave the title unchanged for wording-only work. Never rename another thread. If renaming isn’t supported, skip it without changing the assessment.
+Leave the title unchanged for wording-only work and PRs that update an existing entry. Never rename another thread. If renaming isn’t supported, skip it without changing the assessment.
 
 For a pull request invocation, continue with [PR approval and execution](entry-pull-requests.md#approve-remaining-actions) instead of **Add Approved Entries** below. That route owns publication through the existing PR.
 
