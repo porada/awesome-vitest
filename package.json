@@ -14,7 +14,7 @@
 	},
 	"packageManager": "pnpm@12.31.0",
 	"devDependencies": {
-		"@standard-config/prettier": "^1.23.1",
+		"@standard-config/prettier": "^2.0.0",
 		"prettier": "^3.10.3",
 		"simple-git-hooks": "^2.14.0",
 		"skills": "^1.13.1"
