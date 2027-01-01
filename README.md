@@ -208,6 +208,7 @@
 - [**boxtester**](https://github.com/boxtester-dev/boxtester) — Test AI agent sandbox policies for file access, network requests, and credentials.
 - [**eslint-vitest-rule-tester**](https://github.com/antfu-collective/eslint-vitest-rule-tester) — Test ESLint rules and autofixes with snapshots.
 - [**mcp-vitest**](https://github.com/nixrajput/mcp-vitest) — Test MCP servers.
+- [**vitest-mcp-conformance**](https://github.com/vovanmix-oss/vitest-mcp-conformance) — Test MCP servers for wire-protocol conformance, with custom matchers and snapshot transcripts.
 
 ### Test Utilities
 
