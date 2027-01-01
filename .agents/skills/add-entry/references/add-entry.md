@@ -112,8 +112,8 @@ Run this read-only check once per invocation, the first time you need to select 
 
 ```sh
 gh api graphql --hostname github.com \
-    --raw-field 'query=query { viewer { login } }' \
-    --jq '(.data.viewer.login | ascii_downcase) == "porada"'
+  --raw-field 'query=query { viewer { login } }' \
+  --jq '(.data.viewer.login | ascii_downcase) == "porada"'
 ```
 
 Enable the maintainer workflow only when the command exits successfully and prints exactly `true`. Otherwise, keep the standard workflow. Don’t require a user-run check or change authentication to enable it.
