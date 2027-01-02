@@ -268,6 +268,7 @@
 - [**@mizchi/mutator**](https://github.com/mizchi/mutator) — Find gaps in tests through mutation testing, with Git diff filtering and cached results.
 - [**@stryker-mutator/vitest-runner**](https://stryker-mutator.io/docs/stryker-js/vitest-runner/) — Measure test effectiveness with Stryker mutation testing.
 - [**bruise**](https://github.com/towa0/bruise) — Run mutation tests and simulate HTTP failures based on the Git diff.
+- [**firstfail**](https://github.com/JameMy0001/firstfail) — Check that new and updated tests fail on the old code and pass on the new code.
 - [**flaky-quarantine**](https://github.com/nathaniel-bishop/flaky-quarantine) — Detect and quarantine flaky tests in CI, with history stored on a Git branch.
 - [**mootant**](https://github.com/mootantjs/mootant) — Find test gaps with mutation testing, including Vue and Svelte templates.
 - [**orphan-tests**](https://github.com/Aadi071/orphan-tests) — Find test files that no GitHub Actions job runs and explain why.
